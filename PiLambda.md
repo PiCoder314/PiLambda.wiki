@@ -1,3 +1,3 @@
 # Welcome to the PiLambda wiki!
-## Link
+### Link
 + [PiLambda](PiLambda.netlify.com)
