@@ -1,3 +1,3 @@
 # Welcome to the PiLambda wiki!
 ## Link
-+ PiLambda.netlify.com
++ [PiLambda](PiLambda.netlify.com)
